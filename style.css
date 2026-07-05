@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- CSS GRID STRUCTURE --- */
+.grid-container {
+    display: grid;
+    grid-template-columns: 280px 1fr 120px;
+    grid-template-rows: auto 160px 140px;
+    gap: 15px;
+    width: 100%;
+    max-width: 850px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* --- CARD BASE STYLES --- */
+.card {
+    background-color: #eef1f6;
+    border-radius: 18px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- LEFT SIDEBAR (PROFILE CARD) --- */
+.profile-card {
+    grid-row: span 3;
+    background-color: #a3a1f7;
+    color: #fff;
+    display: flex;
+    padding-left: 45px;
+    /* Space for vertical text */
+}
+
+.sidebar-text {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    transform-origin: left center;
+    white-space: nowrap;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+}
+
+.avatar-container {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-content h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-top: 30px;
+    color: #111;
+}
+
+.profile-content p {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: auto;
+    margin-top: 5px;
+}
+
+.badge {
+    font-size: 9px;
+    border: 1px solid #111;
+    color: #111;
+    padding: 5px 10px;
+    border-radius: 20px;
+    align-self: flex-start;
+    font-weight: bold;
+}
+
+/* --- TITLE CARD --- */
+.title-card {
+    background: transparent;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.main-title {
+    font-size: 64px;
+    font-weight: 800;
+    color: #000;
+    letter-spacing: -2px;
+}
+
+.main-title span {
+    color: #a3a1f7;
+}
+
+/* --- STATS GROUP (RIGHT COLUMN) --- */
+.stats-group {
+    grid-column: 3;
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.stat-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #000;
+    padding: 15px;
+}
+
+.stat-card h3 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.stat-card p {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+/* --- BACKGROUND COLORS --- */
+.teal-bg {
+    background-color: #bcebe3;
+}
+
+.purple-bg {
+    background-color: #c9bcf0;
+}
+
+.orange-bg {
+    background-color: #f7ca7d;
+}
+
+.dark-bg {
+    background-color: #6a6a6a;
+    color: #fff;
+}
+
+.black-bg {
+    background-color: #111;
+}
+
+/* --- MEDIA CARD (CENTER LARGE) --- */
+.media-card {
+    padding: 0;
+}
+
+.media-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* --- BOTTOM ICON CARD --- */
+.icon-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.corner-arrow {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+.icon-logo {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.icon-card p {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* --- ABSTRACT IMAGE CARD --- */
+.abstract-card {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sphere-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
